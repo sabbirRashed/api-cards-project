@@ -4,28 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>jsonplaceholder-cards</title>
 
     <style>
-        body{
-            padding: 20px;
+        body {
+            max-width: 1140px;
+            margin: 50px auto;
         }
-        button{
-            padding: 10px 20px ;
+
+        #cards-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            column-gap: 30px;
+            row-gap: 40px;
+
+        }
+
+        .card {
+            border: 1px solid gray;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 1px 1px 1px gray;
+            height: 100%;
+
         }
     </style>
 </head>
 
 <body>
-    <button onclick="loadData()">Click Me!</button>
+    <!-- <button onclick="loadData()">Click Me!</button> -->
     <button onclick="loadPosts()">Load Posts</button>
 
-    <ol id="post-container">
-
-    </ol>
+    <h1 id="main-heading">All Cards</h1>
+    <div id="cards-container">
+        <div class="card">
+            <h2 class="card-title">This is card title</h2>
+            <p class="card-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab debitis magnam quae eos
+                natus perferendis obcaecati, iste deserunt aperiam vitae. Temporibus illum aperiam amet quis vel
+                perferendis tempore explicabo atque.</p>
+        </div>
+    </div>
 
     <!-- <script src="./Fetch.js"></script> -->
-    <script src="./posts.js"></script>
+    <!-- <script src="./posts.js"></script> -->
+    <script src="./jsonplaceholder-cards.js"></script>
 </body>
 
 </html>
